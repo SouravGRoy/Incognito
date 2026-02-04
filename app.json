@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "CampusVerse",
+    "slug": "campusverse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFB3D9"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.campusverse.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFB3D9"
+      },
+      "package": "com.campusverse.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single",
+      "build": {
+        "babel": {
+          "include": ["@supabase/supabase-js"]
+        }
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow CampusVerse to access your photos to upload profile pictures and posts."
+        }
+      ]
+    ],
+    "scheme": "campusverse",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

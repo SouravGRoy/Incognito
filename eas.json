@@ -1,0 +1,16 @@
+{
+  "profiles": 2,
+  "android": {
+    "preview": {
+      "buildType": "apk"
+    },
+    "production": {
+      "buildType": "app-bundle"
+    }
+  },
+  "ios": {
+    "production": {
+      "bundleIdentifier": "com.campusverse.app"
+    }
+  }
+}
